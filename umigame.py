@@ -1081,7 +1081,7 @@ def launch_colab_selector(
             layout=widgets.Layout(
                 grid_template_columns="repeat(5, 146px)",
                 grid_gap="10px",
-                justify_content="flex-start",,
+                justify_content="flex-start",
             ),
         )
 
